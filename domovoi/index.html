@@ -144,6 +144,8 @@
                                 </div>
                             </div>
                         </div>
+                        <!-- 1.6.0: take this link out when the "New" labels come off the together section. -->
+                        <a href="#together" class="domovoi-hero-new smooth-link"><span class="domovoi-new">New</span> Call home, and share with friends <i class="feather icon-feather-arrow-down"></i></a>
                         <h1 class="alt-font fw-600 ls-minus-2px text-white fs-60 lh-65 sm-fs-45 sm-lh-50 mb-25px">A home assistant that lives in your house, not in the cloud.</h1>
                         <p class="fs-19 lh-32 mb-30px">A voice in every room, your music everywhere, and an app that works even offline. It runs on a computer you own, and your voice never leaves your network.</p>
                         <div>
@@ -210,16 +212,34 @@
         <!-- start section: together -->
         <!-- Friend Houses (1.4.0, for the whole household since 1.4.1), Play with a friend house (1.5.0, plugins/games/HELP.md)
              and chat from away (1.5.0, docs/FAQ.md). Tor is "the house's own private link" here; docs/SECURITY_PRIVACY.md
-             has the detail. -->
+             has the detail.
+             1.6.0 (checked against the domovoi repo's wf/160 branch, docs/RELEASE_NOTES.md "1.6.0 (unreleased)", docs/FAQ.md
+             and docs/INTERNET.md): calls, photos and files with friend houses, future-proof (ML-KEM) links. Keep the limits
+             line under the cards: no push servers, no phone numbers, no phone-to-phone calls. Take the "New" labels off
+             a few months after the release. -->
         <section id="together" class="domovoi-band domovoi-together">
             <div class="container">
                 <div class="row justify-content-center mb-50px sm-mb-30px">
                     <div class="col-lg-8 text-center">
-                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Your house, and your friends' houses</h2>
-                        <p class="fs-18 mb-0">Domovoi houses can make friends: messages, lists and games go straight from one house to the other, encrypted, with no Coders Farm server in between.</p>
+                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Call home. Share with friends. Play together.</h2>
+                        <p class="fs-18 mb-0">Your house can call your family's phones and team up with friends' houses. Calls, messages, photos, files and games go straight from one end to the other, encrypted, with no Coders Farm server in between.</p>
                     </div>
                 </div>
                 <div class="row g-4 justify-content-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-phone-call"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Call home <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Say &ldquo;Domovoi, call Mom&rdquo; and her phones ring, at home or away: whichever she answers first is connected to the room. Phones can call a room too. Calls are never recorded.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-image"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Photos and files <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Send photos, or keep an album in step with a friend's house. Each photo is rebuilt before it goes, so its location and camera details stay home. Files land in a &ldquo;From&rdquo; folder and never open by themselves.</p>
+                        </div>
+                    </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="domovoi-card">
                             <i class="feather icon-feather-users"></i>
@@ -241,7 +261,15 @@
                             <p class="mb-0">Your phone chats with the house over mobile data or someone else's Wi-Fi, through the house's own private link. Set it up once at home.</p>
                         </div>
                     </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-lock"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Future-proof <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Links between friend houses, and to your phone away from home, add post-quantum encryption on top of today's, so they stay private even against computers that don't exist yet.</p>
+                        </div>
+                    </div>
                 </div>
+                <p class="domovoi-limits">Calls ring the Domovoi app, and there are no push servers: away from home, a phone rings while the app is open, and an Android phone can choose to ring with it closed. No calls to regular phone numbers, and no phone-to-phone calls. Away calls, photos and files go over a direct, encrypted link that works best when your router allows it; when it can't connect, Domovoi says so. <a href="#no-company-server" class="smooth-link">How it works with no company server</a>.</p>
             </div>
         </section>
         <!-- end section: together -->
@@ -310,9 +338,12 @@
                             <li><i class="feather icon-feather-check-circle"></i><span>Internet radio, podcasts, audiobooks and videos.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Timers, alarms, reminders, shared lists, the news and a household calendar, by voice.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Shows your other calendars too, on the household calendar and Home's &ldquo;today and next&rdquo; card: add one by its private link, or share your phone's calendars from the app. Read-only: Domovoi never changes them.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Drop in on another room, like an intercom.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Drop in on another room like an intercom, or call someone's phone: &ldquo;call Mom&rdquo;.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Kids' rooms: chosen parents can listen in from their phone at home, like a baby monitor, and talk back. The room's light shows it, every listen is logged for the adults, and nothing is recorded.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Knows who's speaking, with a new voice model that recognizes people about twice as often. Each person says &ldquo;my name is&nbsp;&hellip;&rdquo; once, and Domovoi asks only as many quick follow-ups as it needs to learn their voice.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place. Find photos and videos by what's in them, and ask what a scanned letter says. Printing and scanning too.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place. Photos has a timeline, albums, favorites and &ldquo;On this day&rdquo;, and finds pictures by what's in them. Ask what a scanned letter says. Printing, scanning and zip files too.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Backs up your phone's photos to the house when you're home, and backs up the whole house, or moves it to a new computer, in one file.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Routines you set up, like &ldquo;Good morning&rdquo;, recipes read one step at a time, a printable guest Wi-Fi card, and &ldquo;Is my house OK?&rdquo; answered in one sentence.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Plugins add more, installed from the dashboard.</span></li>
                         </ul>
                     </div>
@@ -321,6 +352,7 @@
                         <ul>
                             <li><i class="feather icon-feather-x-circle"></i><span>No cloud account, and nothing to sign up for.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>No ads, and nothing is sent to Coders Farm.</span></li>
+                            <li><i class="feather icon-feather-x-circle"></i><span>No phone company and no push servers: calls go between your house and your family's phones. It can't call regular phone numbers.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>Your voice doesn't leave your network: speech is understood on your own computer.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>It doesn't decide when to use the internet; your household does. At setup you choose: yes, always; sometimes; or no, keep everything in the house. You can change it later in Settings &rarr; Privacy &rarr; Internet.</span></li>
                         </ul>
@@ -335,7 +367,7 @@
                 <div class="row justify-content-center mb-50px sm-mb-30px">
                     <div class="col-lg-8 text-center">
                         <h2 class="alt-font text-dark-gray fw-600 ls-minus-2px mb-15px">The Android app</h2>
-                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone, listens along to a room's music, and chats with the house when you're away. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
+                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone: it takes calls from your rooms, backs up your photos, listens along to a room's music, and chats with the house when you're away. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
                         <a href="https://play.google.com/store/apps/details?id=com.domovoi.app" target="_blank" class="btn btn-large btn-rounded btn-domovoi fw-600 mb-15px"><i class="fa-brands fa-google-play me-10px"></i>Get it on Google Play</a>
                         <p class="mb-0 fs-15">Or download the APK from <a href="https://github.com/coders-farm-official/domovoi/releases" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">the GitHub releases page</a>: the 64-bit APK fits almost every phone from about 2017 on, and the 32-bit one is for older and budget phones (everything except the on-device assistant).</p>
                     </div>
@@ -494,7 +526,10 @@
                                 </div>
                                 <div id="domovoi-faq-04" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
-                                        <p>Not yet, but one is coming. <a href="https://forms.gle/wbz194RhuLmJdg3D8" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">Get an email</a> when it's out.</p>
+                                        <!-- 1.6.0: the iPhone app's first App Store release ships alongside it. OWNER: confirm the feature list
+                                             with the Mac session (no on-device AI chat in 1.0), and put in the App Store link. -->
+                                        <p>Yes. The iPhone app talks to your house, chats with it from away, plays your media, and turns an old iPhone into a room.</p>
+                                        <p class="owner-todo">OWNER: App Store link here once the listing is live.</p>
                                     </div>
                                 </div>
                             </div>
@@ -507,6 +542,21 @@
                                 <div id="domovoi-faq-04b" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
                                         <p>Yes, on a Mac with Apple silicon and macOS 26 or later. <a href="https://github.com/coders-farm-official/domovoi/releases/latest/download/DomovoiSetup-mac.pkg" class="text-dark-gray fw-600 text-decoration-line-bottom">Download the Mac installer</a> and open it: the server runs in a small Linux virtual machine, with the AI models and speech recognition on the Mac's graphics chip.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 1.6.0: docs/INTERNET.md on wf/160 lists the STUN lookups and "Don't ask outside servers"; Tor is
+                                 "never a Coders Farm server" there too. -->
+                            <div id="no-company-server" class="accordion-item">
+                                <div class="accordion-header">
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-08" aria-expanded="false" data-bs-parent="#domovoi-faq">
+                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">How do calls and sharing work with no company server?</div>
+                                    </a>
+                                </div>
+                                <div id="domovoi-faq-08" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
+                                    <div class="accordion-body last-paragraph-no-margin">
+                                        <p>Your house reaches a friend's house, and your phone when you're away, over its own private link through Tor, a network of volunteer-run relays. Big things, like photos, files and the sound of a call, go over a direct, encrypted connection between the two ends.</p>
+                                        <p>To make that direct connection, your house may ask a public lookup server what its internet address is. That server learns the address and nothing else, and you can turn these lookups off. No Coders Farm server is ever involved.</p>
                                     </div>
                                 </div>
                             </div>
