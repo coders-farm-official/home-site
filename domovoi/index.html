@@ -444,6 +444,24 @@
                                     </div>
                                 </div>
                             </div>
+                            <!-- Checked at v1.5.0: docs/FAQ.md "Is AI optional?", README, docs/WINDOWS_HOST.md (download sizes,
+                                 Whisper on the CPU), docs/LINUX_HOST.md "ARM and VMs" (a Raspberry Pi answers in tens of seconds;
+                                 --no-ai-models), docs/PHOTOS_AND_VIDEOS.md. The repo gives no lower memory minimum without AI
+                                 (Windows still asks for 16 GB), so don't add one here. -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-01b" aria-expanded="false" data-bs-parent="#domovoi-faq">
+                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">Can I turn the AI off?</div>
+                                    </a>
+                                </div>
+                                <div id="domovoi-faq-01b" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
+                                    <div class="accordion-body last-paragraph-no-margin">
+                                        <p><strong>Yes!</strong> Domovoi does as much or as little as you want it to. Setup asks whether to include AI chat and questions, and an admin can switch them off or back on any time in Settings &rarr; Chat &amp; AI &rarr; Models. With AI off, the house keeps doing what you ask: music, timers, reminders, the calendar, announcements and drop-in by voice, house commands typed in a chat, plugins, the dashboard and the app. Only the open-ended parts switch off: answers to open questions, jokes, and commands said in your own words. Speech recognition and Domovoi's voices stay, since talking to the house needs them, and they run on your server.</p>
+                                        <p>Almost everything else has its own switch too: whether Domovoi uses the internet at all, friend houses, understanding your photos and videos, faces and photo places, and every plugin, games and radio included. Turn on what your household wants and leave the rest off.</p>
+                                        <p>Leaving AI out also makes for a lighter server. The AI models are the biggest download, so Windows setup without them downloads about 4.5 GB instead of 10.5 to 13.5 GB, and they're the main thing a graphics card speeds up. That makes small computers practical: on a Raspberry Pi 5, where AI answers take tens of seconds, just leave the AI out.</p>
+                                    </div>
+                                </div>
+                            </div>
                             <div class="accordion-item">
                                 <div class="accordion-header">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-02" aria-expanded="false" data-bs-parent="#domovoi-faq">
