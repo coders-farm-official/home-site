@@ -126,10 +126,10 @@
         </header>
         <!-- end header -->
         <!-- start section: hero -->
-        <!-- Copy here and below is checked against the domovoi repo's v1.3.0 tag and main (README, docs/WINDOWS_HOST.md,
-             docs/LINUX_HOST.md, docs/SPARE_DEVICE_SATELLITES.md, docs/RELEASE_NOTES.md, docs/release/v1.3.0.md, android/README.md,
-             SECURITY.md). No Domovoi versions, sizes of release files or checksums on purpose: every download link points at the
-             current release. -->
+        <!-- Copy here and below is checked against the domovoi repo's v1.5.1 tag and main (README, docs/WINDOWS_HOST.md,
+             docs/LINUX_HOST.md, docs/SPARE_DEVICE_SATELLITES.md, docs/FAQ.md, docs/RELEASE_NOTES.md, docs/release/v1.3.0.md to
+             v1.5.0.md, plugins/games/HELP.md, docs/PLUGIN_DEVELOPMENT.md 4.22, android/README.md, SECURITY.md). No Domovoi versions, sizes of release files or
+             checksums on purpose: every download link points at the current release. -->
         <section class="domovoi-band position-relative overflow-hidden inner-page-top">
             <div class="container">
                 <div class="row align-items-center justify-content-center">
@@ -186,7 +186,7 @@
                         <div class="h-100 p-40px border-radius-6px box-shadow-large bg-white">
                             <i class="feather icon-feather-monitor domovoi-intro-icon"></i>
                             <h3 class="alt-font text-dark-gray fw-600 fs-24 mt-15px mb-10px">A server at home</h3>
-                            <p class="mb-0">A Windows or Linux computer you own runs it all: understanding speech, the AI, your library and the dashboard.</p>
+                            <p class="mb-0">A Windows, Mac or Linux computer you own runs it all: understanding speech, the AI, your library and the dashboard.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
@@ -207,6 +207,44 @@
             </div>
         </section>
         <!-- end section: what it is -->
+        <!-- start section: together -->
+        <!-- Friend Houses (1.4.0, for the whole household since 1.4.1), Play with a friend house (1.5.0, plugins/games/HELP.md)
+             and chat from away (1.5.0, docs/FAQ.md). Tor is "the house's own private link" here; docs/SECURITY_PRIVACY.md
+             has the detail. -->
+        <section id="together" class="domovoi-band domovoi-together">
+            <div class="container">
+                <div class="row justify-content-center mb-50px sm-mb-30px">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Your house, and your friends' houses</h2>
+                        <p class="fs-18 mb-0">Domovoi houses can make friends: messages, lists and games go straight from one house to the other, encrypted, with no Coders Farm server in between.</p>
+                    </div>
+                </div>
+                <div class="row g-4 justify-content-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-users"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Friend houses</h3>
+                            <p class="mb-0">Make friends with other Domovoi houses, then send messages and share lists, by voice too: &ldquo;send the Bassetts a message&rdquo;. Off until an admin turns it on.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-play-circle"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Play together</h3>
+                            <p class="mb-0">Card games like Spades and Euchre on the Play page, around the house or with a friend's house. They're the first games on a new kind of online play with no cloud and no game server: each move goes straight from your house to theirs, and any plugin can build on it.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-message-circle"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Chat from away</h3>
+                            <p class="mb-0">Your phone chats with the house over mobile data or someone else's Wi-Fi, through the house's own private link. Set it up once at home.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section: together -->
         <!-- start section: at home -->
         <section id="at-home" class="domovoi-download">
             <div class="container">
@@ -237,6 +275,9 @@
                                 <button type="button" class="domovoi-command-copy" data-copy-command="linux-install-command" aria-label="Copy the Linux install command">Copy</button>
                             </div>
                             <p class="mb-0 fs-15">It asks a few questions, checks that what it downloaded is the signed release, and ends with the address to open from your phone. <a href="https://github.com/coders-farm-official/domovoi/blob/main/docs/LINUX_HOST.md#install" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">The Linux guide</a> shows how to read the script before you run it.</p>
+                            <!-- The Mac installer as the README's "Install" section describes it (Apple silicon, macOS 26 or later). -->
+                            <p class="mb-15px mt-20px fs-15"><strong>On a Mac?</strong> A Mac with Apple silicon and macOS 26 or later runs the server too, in a small Linux virtual machine, with the AI on the Mac's graphics chip. The first time, macOS stops the installer: open System Settings &rarr; Privacy &amp; Security and choose Open Anyway.</p>
+                            <a href="https://github.com/coders-farm-official/domovoi/releases/latest/download/DomovoiSetup-mac.pkg" class="btn btn-medium btn-rounded btn-outline-domovoi fw-600"><i class="feather icon-feather-download me-5px"></i> Download for Mac</a>
                         </div>
                     </div>
                     <div class="col-lg-5 col-md-6">
@@ -245,6 +286,7 @@
                             <h3 class="alt-font text-dark-gray fw-600">The rooms</h3>
                             <p>Any room can have Domovoi: a Raspberry Pi speaker, a spare Linux or Windows laptop, or an old Android phone or tablet in room mode.</p>
                             <p>Add one from your server's dashboard under Settings &rarr; Household &rarr; Rooms. It joins with a one-time approval code, and then it hears the wake word, answers, plays music, rings timers and works as an intercom.</p>
+                            <p>A room can have more than one: a speaker on the counter and a phone on the shelf hear one wake word as one, and play together.</p>
                             <ul class="requirements">
                                 <li>Keep laptops and phones on a charger, on a hard surface, with a charge limit if they have one.</li>
                                 <li>A phone or tablet becomes a room through the Android app, with nothing else to install.</li>
@@ -270,7 +312,7 @@
                             <li><i class="feather icon-feather-check-circle"></i><span>Shows your other calendars too, on the household calendar and Home's &ldquo;today and next&rdquo; card: add one by its private link, or share your phone's calendars from the app. Read-only: Domovoi never changes them.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Drop in on another room, like an intercom.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Knows who's speaking, with a new voice model that recognizes people about twice as often. Each person says &ldquo;my name is&nbsp;&hellip;&rdquo; once, and Domovoi asks only as many quick follow-ups as it needs to learn their voice.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place, with printing and scanning.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place. Find photos and videos by what's in them, and ask what a scanned letter says. Printing and scanning too.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Plugins add more, installed from the dashboard.</span></li>
                         </ul>
                     </div>
@@ -293,7 +335,7 @@
                 <div class="row justify-content-center mb-50px sm-mb-30px">
                     <div class="col-lg-8 text-center">
                         <h2 class="alt-font text-dark-gray fw-600 ls-minus-2px mb-15px">The Android app</h2>
-                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
+                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone, listens along to a room's music, and chats with the house when you're away. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
                         <a href="https://play.google.com/store/apps/details?id=com.domovoi.app" target="_blank" class="btn btn-large btn-rounded btn-domovoi fw-600 mb-15px"><i class="fa-brands fa-google-play me-10px"></i>Get it on Google Play</a>
                         <p class="mb-0 fs-15">Or download the APK from <a href="https://github.com/coders-farm-official/domovoi/releases" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">the GitHub releases page</a>: the 64-bit APK fits almost every phone from about 2017 on, and the 32-bit one is for older and budget phones (everything except the on-device assistant).</p>
                     </div>
@@ -402,6 +444,24 @@
                                     </div>
                                 </div>
                             </div>
+                            <!-- Checked at v1.5.0: docs/FAQ.md "Is AI optional?", README, docs/WINDOWS_HOST.md (download sizes,
+                                 Whisper on the CPU), docs/LINUX_HOST.md "ARM and VMs" (a Raspberry Pi answers in tens of seconds;
+                                 --no-ai-models), docs/PHOTOS_AND_VIDEOS.md. The repo gives no lower memory minimum without AI
+                                 (Windows still asks for 16 GB), so don't add one here. -->
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-01b" aria-expanded="false" data-bs-parent="#domovoi-faq">
+                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">Can I turn the AI off?</div>
+                                    </a>
+                                </div>
+                                <div id="domovoi-faq-01b" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
+                                    <div class="accordion-body last-paragraph-no-margin">
+                                        <p><strong>Yes!</strong> Domovoi does as much or as little as you want it to. Setup asks whether to include AI chat and questions, and an admin can switch them off or back on any time in Settings &rarr; Chat &amp; AI &rarr; Models. With AI off, the house keeps doing what you ask: music, timers, reminders, the calendar, announcements and drop-in by voice, house commands typed in a chat, plugins, the dashboard and the app. Only the open-ended parts switch off: answers to open questions, jokes, and commands said in your own words. Speech recognition and Domovoi's voices stay, since talking to the house needs them, and they run on your server.</p>
+                                        <p>Almost everything else has its own switch too: whether Domovoi uses the internet at all, friend houses, understanding your photos and videos, faces and photo places, and every plugin, games and radio included. Turn on what your household wants and leave the rest off.</p>
+                                        <p>Leaving AI out also makes for a lighter server. The AI models are the biggest download, so Windows setup without them downloads about 4.5 GB instead of 10.5 to 13.5 GB, and they're the main thing a graphics card speeds up. That makes small computers practical: on a Raspberry Pi 5, where AI answers take tens of seconds, just leave the AI out.</p>
+                                    </div>
+                                </div>
+                            </div>
                             <div class="accordion-item">
                                 <div class="accordion-header">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-02" aria-expanded="false" data-bs-parent="#domovoi-faq">
@@ -410,7 +470,7 @@
                                 </div>
                                 <div id="domovoi-faq-02" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
-                                        <p>Not for the phone app: its assistant and your phone's own music, videos and photos work without one. A server on a Windows 11 PC or a Linux computer (Ubuntu, Debian, Linux Mint or Pop!_OS) adds the voice in every room, the shared library and the dashboard. <a href="#at-home" class="smooth-link text-dark-gray fw-600 text-decoration-line-bottom">Set one up</a>.</p>
+                                        <p>Not for the phone app: its assistant and your phone's own music, videos and photos work without one. A server on a Windows 11 PC, a Mac with Apple silicon or a Linux computer (Ubuntu, Debian, Linux Mint or Pop!_OS) adds the voice in every room, the shared library and the dashboard. <a href="#at-home" class="smooth-link text-dark-gray fw-600 text-decoration-line-bottom">Set one up</a>.</p>
                                     </div>
                                 </div>
                             </div>
@@ -446,7 +506,7 @@
                                 </div>
                                 <div id="domovoi-faq-04b" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
-                                        <p>Not yet, but it's coming for Apple Silicon Macs. Until then, the server runs on a Windows 11 PC or a Linux computer. <a href="https://forms.gle/wbz194RhuLmJdg3D8" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">Get an email</a> when it's ready.</p>
+                                        <p>Yes, on a Mac with Apple silicon and macOS 26 or later. <a href="https://github.com/coders-farm-official/domovoi/releases/latest/download/DomovoiSetup-mac.pkg" class="text-dark-gray fw-600 text-decoration-line-bottom">Download the Mac installer</a> and open it: the server runs in a small Linux virtual machine, with the AI models and speech recognition on the Mac's graphics chip.</p>
                                     </div>
                                 </div>
                             </div>
@@ -465,12 +525,13 @@
                             <div class="accordion-item">
                                 <div class="accordion-header">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-06" aria-expanded="false" data-bs-parent="#domovoi-faq">
-                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">Why does Windows or Android warn me when I install it?</div>
+                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">Why does Windows, macOS or Android warn me when I install it?</div>
                                     </a>
                                 </div>
                                 <div id="domovoi-faq-06" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
                                         <p><strong>Windows:</strong> the installer doesn't carry a Windows code-signing certificate yet, so Windows shows &ldquo;Windows protected your PC&rdquo;. Choose More info, check the file is the DomovoiSetup.exe you downloaded, then Run anyway. Smart App Control has to be off.</p>
+                                        <p><strong>Mac:</strong> the installer isn't from an identified developer yet, so macOS won't open it the first time. Open System Settings &rarr; Privacy &amp; Security, choose Open Anyway, and enter your login password.</p>
                                         <p><strong>Android:</strong> Google Play installs it with no warning. An APK from GitHub makes Android ask before installing an app from outside Google Play; that's expected. To be sure a file is ours, compare it with the release's SHA-256 checksums.</p>
                                     </div>
                                 </div>
