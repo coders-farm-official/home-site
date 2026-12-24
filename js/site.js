@@ -164,12 +164,95 @@
         });
     }
 
+    function normalizeForSearch(text) {
+        var lower = String(text).toLowerCase();
+        return lower.normalize ? lower.normalize('NFD').replace(/[̀-ͯ]/g, '') : lower;
+    }
+
+    // The plugins catalog on /domovoi/plugins/: every card is plain HTML in the page, so the list works without
+    // JavaScript. This shows the search box and filter buttons, and hides the cards that don't match. Each word typed
+    // must appear somewhere on a card, and a card must carry every pressed filter in its data-tags. ?q= fills the box.
+    function setupPluginCatalog() {
+        var catalog = document.querySelector('[data-plugin-catalog]');
+        if (!catalog) {
+            return;
+        }
+        var controls = catalog.querySelector('.plugin-controls');
+        var input = catalog.querySelector('#plugin-search');
+        var chips = catalog.querySelectorAll('[data-plugin-filter]');
+        var columns = catalog.querySelectorAll('.plugin-col');
+        var count = catalog.querySelector('.plugin-count');
+        var empty = catalog.querySelector('.plugin-empty');
+        var texts = Array.prototype.map.call(columns, function (column) {
+            return normalizeForSearch(column.textContent);
+        });
+
+        function pressedFilters() {
+            return Array.prototype.filter.call(chips, function (chip) {
+                return chip.getAttribute('aria-pressed') === 'true';
+            }).map(function (chip) {
+                return chip.getAttribute('data-plugin-filter');
+            });
+        }
+
+        function apply() {
+            var words = normalizeForSearch(input.value).split(/\s+/).filter(Boolean);
+            var filters = pressedFilters();
+            var shown = 0;
+            Array.prototype.forEach.call(columns, function (column, index) {
+                var tags = (column.getAttribute('data-tags') || '').split(/\s+/);
+                var matches = words.every(function (word) {
+                    return texts[index].indexOf(word) !== -1;
+                }) && filters.every(function (filter) {
+                    return tags.indexOf(filter) !== -1;
+                });
+                column.hidden = !matches;
+                if (matches) {
+                    shown += 1;
+                }
+            });
+            count.textContent = shown === 1 ? '1 plugin' : shown + ' plugins';
+            empty.hidden = shown !== 0;
+        }
+
+        function keepQueryInAddress() {
+            try {
+                var query = input.value.trim();
+                history.replaceState(null, '', location.pathname + (query ? '?q=' + encodeURIComponent(query) : '') + location.hash);
+            } catch (error) {
+                // the address is only a convenience
+            }
+        }
+
+        try {
+            var fromAddress = new URLSearchParams(location.search).get('q');
+            if (fromAddress) {
+                input.value = fromAddress;
+            }
+        } catch (error) {
+            // older browsers: start with an empty box
+        }
+        input.addEventListener('input', function () {
+            apply();
+            keepQueryInAddress();
+        });
+        Array.prototype.forEach.call(chips, function (chip) {
+            chip.addEventListener('click', function () {
+                chip.setAttribute('aria-pressed', chip.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+                apply();
+            });
+        });
+        controls.hidden = false;
+        apply();
+    }
+
     window.addEventListener('load', function () {
         var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
         fontsReady.then(fitSwitchButtonLabels);
         setupSmoothLinks();
         setupCopyLinks();
         setupCopyCommands();
+        setupPluginCatalog();
         if (landingHash) {
             setTimeout(function () {
                 scrollToLandingSection(landingHash);

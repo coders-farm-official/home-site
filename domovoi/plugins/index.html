@@ -1,0 +1,400 @@
+<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>Domovoi plugins: sleep sounds, weather, an offline library and more - Coders Farm</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="Coders Farm">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Plugins add more to your Domovoi house: sleep sounds and bedtime stories, weather, Wikipedia on your shelf, and image generation on your own computer. Free and open source, from Coders Farm.">
+        <link rel="canonical" href="https://codersfarm.org/domovoi/plugins/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Coders Farm">
+        <meta property="og:url" content="https://codersfarm.org/domovoi/plugins/">
+        <meta property="og:title" content="Domovoi plugins: more for your house to do">
+        <meta property="og:description" content="Sleep sounds, weather, an offline library and image generation for your Domovoi house. Free and open source, from Coders Farm.">
+        <meta property="og:image" content="https://codersfarm.org/images/og-domovoi.jpg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Domovoi's amber cat: the open-source voice assistant. Your voice stays home.">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:site" content="@coders_farm">
+        <!-- favicon icon -->
+        <link rel="shortcut icon" href="/images/cropped-codersfarm.png">
+        <link rel="apple-touch-icon" href="/images/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="/images/apple-touch-icon-114x114.png">
+        <!-- google fonts preconnect -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- style sheets and font icons -->
+        <link rel="stylesheet" href="/css/vendors.min.css"/>
+        <link rel="stylesheet" href="/css/icon.min.css"/>
+        <link rel="stylesheet" href="/css/style.css"/>
+        <link rel="stylesheet" href="/css/responsive.css"/>
+        <link rel="stylesheet" href="/css/elearning.css" />
+        <link rel="stylesheet" href="/css/site.css" />
+        <script src="/js/site.js"></script>
+    </head>
+    <body data-mobile-nav-trigger-alignment="right" data-mobile-nav-style="modern" data-mobile-nav-bg-color="#313e3b">
+        <!-- start header -->
+        <header>
+            <!-- start navigation -->
+            <nav class="navbar navbar-expand-lg header-light bg-white header-reverse" data-header-hover="light">
+                <div class="container-fluid">
+                    <div class="col-auto col-lg-2 me-lg-0 me-auto">
+                        <a class="navbar-brand" href="/">
+                            <img src="/images/cf-wide-logo.png" alt="Coders Farm" class="default-logo">
+                            <img src="/images/cf-wide-logo.png" alt="Coders Farm" class="alt-logo">
+                            <img src="/images/cf-wide-logo.png" alt="Coders Farm" class="mobile-logo">
+                        </a>
+                    </div>
+                    <div class="col-auto menu-order position-static">
+                        <button class="navbar-toggler float-start" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-line"></span>
+                            <span class="navbar-toggler-line"></span>
+                            <span class="navbar-toggler-line"></span>
+                            <span class="navbar-toggler-line"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav alt-font">
+                                <li class="nav-item"><a href="https://learn.codersfarm.org" class="nav-link">Learn</a></li>
+                                <li class="nav-item"><a href="/domovoi/" class="nav-link">Domovoi</a></li>
+                                <li class="nav-item"><a href="/about/" class="nav-link">About</a></li>
+                                <li class="nav-item"><a href="https://donate.codersfarm.org" class="nav-link">Donate</a></li>
+                                <li class="nav-item">
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                </li>
+                                <li class="nav-item">
+                                    <a class="twitter" href="https://x.com/coders_farm" target="_blank" aria-label="Coders Farm on X">
+                                        <i class="fa-brands fa-x-twitter fa-2xl"></i>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                </li>
+                                <li class="nav-item">
+                                    <a class="linkedin" href="https://www.linkedin.com/company/7802043/" target="_blank" aria-label="Coders Farm on LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in fa-2xl"></i>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                </li>
+                                <li class="nav-item">
+                                    <a class="facebook" href="https://www.facebook.com/codersfarm" target="_blank" aria-label="Coders Farm on Facebook">
+                                        <i class="fa-brands fa-facebook-f fa-2xl"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-auto col-lg-2 text-end d-none d-sm-flex">
+                        <div class="header-icon" style="margin-bottom: 5px;">
+                            <a href="https://learn.codersfarm.org" class="btn btn-large btn-dark-gray btn-box-shadow btn-rounded btn-switch-text text-nowrap">
+                                <span>
+                                    <span class="btn-double-text" data-text="It's free!">Start learning</span>
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- end navigation -->
+        </header>
+        <!-- end header -->
+        <!-- start section: hero -->
+        <!-- The plugin cards come from website-brief-plugins.md (Domovoi Core, 2026-12-09), checked against each plugin's own
+             README, domovoi-plugin.toml and LICENSE (domovoi-plugin-sleep, -weather, -kiwix, -imagegen), and the intro against
+             the domovoi repo (README "trust screen", docs/CONTAINER_GUARD.md, docs/INTERNET.md "What the answer can't reach").
+             Not on this page: plugins the owner is holding back (the Jellyfin plugin is one, whatever its repo's
+             visibility), and the bundled Games, Cards and Radio (a separate decision). All four listed plugins are public
+             under coders-farm-official with releases (checked 2026-12-24), so each card links its repo and carries the
+             address to paste, as each plugin's README "Install" section gives it. Third-party names (Kiwix, Wikipedia, MET Norway, OpenStreetMap, ComfyUI) are allowed
+             on this page only: the plugins are built on them, and several licences require the credit. -->
+        <section class="domovoi-band position-relative overflow-hidden inner-page-top">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-8 col-lg-10 text-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <a href="/domovoi/" class="domovoi-back"><i class="feather icon-feather-arrow-left"></i> Domovoi</a>
+                        <h1 class="alt-font fw-600 ls-minus-2px text-white fs-60 lh-65 sm-fs-45 sm-lh-50 mb-25px">Plugins: more for your house to do.</h1>
+                        <p class="fs-19 lh-32 mb-30px">From sleep sounds to Wikipedia on your shelf, plugins give your Domovoi house new things to do. Install them from your dashboard's Plugins page, and decide what each one may touch.</p>
+                        <div>
+                            <a href="#catalog" class="btn btn-large btn-rounded btn-domovoi fw-600 me-20px sm-me-10px mb-15px smooth-link">Browse the plugins <i class="feather icon-feather-arrow-down ms-5px"></i></a>
+                            <a href="#community" class="btn btn-large btn-rounded btn-play-light fw-600 mb-15px smooth-link"><i class="fa-brands fa-discord me-10px"></i>Find more on Discord</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section: hero -->
+        <!-- start section: how plugins work -->
+        <section class="domovoi-intro">
+            <div class="container">
+                <div class="row justify-content-center mb-50px sm-mb-30px">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="alt-font text-dark-gray fw-600 ls-minus-2px mb-15px">How plugins work</h2>
+                        <p class="fs-18 mb-0">A plugin adds to Domovoi without changing what's already there. You stay in charge of what it can do.</p>
+                    </div>
+                </div>
+                <div class="row g-4 justify-content-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="h-100 p-35px border-radius-6px box-shadow-large bg-white">
+                            <i class="feather icon-feather-shield domovoi-intro-icon"></i>
+                            <h3 class="alt-font text-dark-gray fw-600 fs-22 mt-15px mb-10px">See it before you install</h3>
+                            <p class="mb-0">A trust screen shows what a plugin asks for, like the network or the house's hardware, with its own warnings in plain words.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="h-100 p-35px border-radius-6px box-shadow-large bg-white">
+                            <i class="feather icon-feather-box domovoi-intro-icon"></i>
+                            <h3 class="alt-font text-dark-gray fw-600 fs-22 mt-15px mb-10px">Watched while it runs</h3>
+                            <p class="mb-0">A plugin that runs its own server does it in a container. Domovoi checks it every 30 seconds and tells you if it fails or looks tampered with.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="h-100 p-35px border-radius-6px box-shadow-large bg-white">
+                            <i class="feather icon-feather-globe domovoi-intro-icon"></i>
+                            <h3 class="alt-font text-dark-gray fw-600 fs-22 mt-15px mb-10px">Your internet rules</h3>
+                            <p class="mb-0">What a plugin asks Domovoi to fetch follows your house's internet setting. Settings &rarr; Privacy &rarr; Internet lists any plugin that may go online on its own, so you can switch it off.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="h-100 p-35px border-radius-6px box-shadow-large bg-white">
+                            <i class="feather icon-feather-heart domovoi-intro-icon"></i>
+                            <h3 class="alt-font text-dark-gray fw-600 fs-22 mt-15px mb-10px">Free and open</h3>
+                            <p class="mb-0">Plugins from Coders Farm are free and MIT licensed, just like Domovoi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section: how plugins work -->
+        <!-- start section: catalog -->
+        <section id="catalog" class="plugin-catalog" data-plugin-catalog>
+            <div class="container">
+                <div class="row justify-content-center mb-40px sm-mb-30px">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="alt-font text-dark-gray fw-600 ls-minus-2px mb-15px">Plugins from Coders Farm</h2>
+                        <p class="fs-18 mb-0">Free and open source. Copy a plugin's address, then paste it into your dashboard's Plugins page.</p>
+                    </div>
+                </div>
+                <!-- The search and filters need JavaScript, so they start hidden; js/site.js shows them. Every card stays
+                     visible without it. Tags: offline, internet, ai, gpu. -->
+                <div class="plugin-controls" hidden>
+                    <div class="plugin-search">
+                        <i class="feather icon-feather-search" aria-hidden="true"></i>
+                        <label for="plugin-search" class="visually-hidden">Search plugins</label>
+                        <input type="search" id="plugin-search" placeholder="Search, like &ldquo;rain&rdquo; or &ldquo;Wikipedia&rdquo;" autocomplete="off">
+                    </div>
+                    <div class="plugin-chips" role="group" aria-label="Show only plugins that">
+                        <button type="button" class="plugin-chip" data-plugin-filter="offline" aria-pressed="false">Work offline</button>
+                        <button type="button" class="plugin-chip" data-plugin-filter="internet" aria-pressed="false">Need the internet</button>
+                        <button type="button" class="plugin-chip" data-plugin-filter="ai" aria-pressed="false">Use the house's AI</button>
+                        <button type="button" class="plugin-chip" data-plugin-filter="gpu" aria-pressed="false">Need an NVIDIA graphics card</button>
+                    </div>
+                    <p class="plugin-count" aria-live="polite">4 plugins</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6 plugin-col" data-tags="offline ai">
+                        <article class="plugin-card">
+                            <div class="plugin-card-top"><i class="feather icon-feather-moon" aria-hidden="true"></i><a href="https://github.com/coders-farm-official/domovoi-plugin-sleep" target="_blank" class="plugin-repo"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></div>
+                            <h3 class="alt-font text-dark-gray fw-600">Sleep Sounds</h3>
+                            <p class="plugin-tagline">Sleep sounds and bedtime stories in any room, made right in your house.</p>
+                            <ul class="plugin-points">
+                                <li>Say &ldquo;play rain sounds in the bedroom for 45 minutes&rdquo;, and it fades out and stops on its own.</li>
+                                <li>Rain, ocean waves, a thunderstorm, a campfire, white, pink and brown noise and more, each built live on your house and all at the same loudness. Nothing to download, and it works fully offline.</li>
+                                <li>Storytime: &ldquo;tell a huge bedtime story about otters in the kids' room&rdquo;, written by the house's own AI as it plays, for as long as you ask.</li>
+                            </ul>
+                            <p class="plugin-note"><strong>Good to know:</strong> Storytime needs the house's AI to be on. The sounds need nothing.</p>
+                            <ul class="plugin-tags"><li>Works offline</li><li>Uses the house's AI</li></ul>
+                            <p class="plugin-install"><i class="feather icon-feather-download" aria-hidden="true"></i> To install, open your dashboard's Plugins page and paste this address:</p>
+                            <div class="domovoi-command plugin-address">
+                                <code id="plugin-address-sleep">https://github.com/coders-farm-official/domovoi-plugin-sleep</code>
+                                <button type="button" class="domovoi-command-copy" data-copy-command="plugin-address-sleep" aria-label="Copy the address of the Sleep Sounds plugin">Copy</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-6 plugin-col" data-tags="internet">
+                        <article class="plugin-card">
+                            <div class="plugin-card-top"><i class="feather icon-feather-cloud-rain" aria-hidden="true"></i><a href="https://github.com/coders-farm-official/domovoi-plugin-weather" target="_blank" class="plugin-repo"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></div>
+                            <h3 class="alt-font text-dark-gray fw-600">Weather</h3>
+                            <p class="plugin-tagline">Ask the weather out loud, or see the week at a glance.</p>
+                            <ul class="plugin-points">
+                                <li>&ldquo;Will it rain tomorrow?&rdquo;, &ldquo;Do I need an umbrella?&rdquo;, &ldquo;Weather in Denver&rdquo;: short answers, in &deg;F or &deg;C to suit your country.</li>
+                                <li>A Weather page with today, the next hours and the week, for home and any places you save.</li>
+                            </ul>
+                            <p class="plugin-note"><strong>Good to know:</strong> forecasts come from the internet, so it works only while your house's internet setting allows it, and says so plainly when it doesn't.</p>
+                            <p class="plugin-credit">Forecasts by MET Norway (CC BY 4.0). Place search &copy; OpenStreetMap contributors.</p>
+                            <ul class="plugin-tags"><li>Needs the internet</li></ul>
+                            <p class="plugin-install"><i class="feather icon-feather-download" aria-hidden="true"></i> To install, open your dashboard's Plugins page and paste this address:</p>
+                            <div class="domovoi-command plugin-address">
+                                <code id="plugin-address-weather">https://github.com/coders-farm-official/domovoi-plugin-weather</code>
+                                <button type="button" class="domovoi-command-copy" data-copy-command="plugin-address-weather" aria-label="Copy the address of the Weather plugin">Copy</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-6 plugin-col" data-tags="offline ai">
+                        <article class="plugin-card">
+                            <div class="plugin-card-top"><i class="feather icon-feather-book-open" aria-hidden="true"></i><a href="https://github.com/coders-farm-official/domovoi-plugin-kiwix" target="_blank" class="plugin-repo"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></div>
+                            <h3 class="alt-font text-dark-gray fw-600">Kiwix Offline Library</h3>
+                            <p class="plugin-tagline">Wikipedia and more, on your shelf. No internet needed to read it.</p>
+                            <ul class="plugin-points">
+                                <li>Keep Wikipedia, WikiMed, iFixit, Wiktionary and thousands more on your house, with the open-source Kiwix project.</li>
+                                <li>Ask out loud: &ldquo;look up quantum entanglement&rdquo;. The house reads the article's opening straight away, then a short summary from its own AI. Chat can look things up there too, and says which article it used.</li>
+                                <li>A Library tab to search, see your shelf and download new archives, with downloads that pick up where they stopped.</li>
+                            </ul>
+                            <p class="plugin-note"><strong>Good to know:</strong> downloading archives needs the internet and plenty of space (all of English Wikipedia is many GB). Reading them doesn't. It runs Kiwix's own server in a container Domovoi looks after.</p>
+                            <p class="plugin-credit">Each archive carries its own licence; Wikipedia's is CC BY-SA.</p>
+                            <ul class="plugin-tags"><li>Works offline</li><li>Uses the house's AI</li></ul>
+                            <p class="plugin-install"><i class="feather icon-feather-download" aria-hidden="true"></i> To install, open your dashboard's Plugins page and paste this address:</p>
+                            <div class="domovoi-command plugin-address">
+                                <code id="plugin-address-kiwix">https://github.com/coders-farm-official/domovoi-plugin-kiwix</code>
+                                <button type="button" class="domovoi-command-copy" data-copy-command="plugin-address-kiwix" aria-label="Copy the address of the Kiwix Offline Library plugin">Copy</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-6 plugin-col" data-tags="gpu">
+                        <article class="plugin-card">
+                            <div class="plugin-card-top"><i class="feather icon-feather-image" aria-hidden="true"></i><a href="https://github.com/coders-farm-official/domovoi-plugin-image-gen" target="_blank" class="plugin-repo"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></div>
+                            <h3 class="alt-font text-dark-gray fw-600">Image Generation</h3>
+                            <p class="plugin-tagline">Make images on your own computer. Nothing you type leaves the house.</p>
+                            <ul class="plugin-points">
+                                <li>One click sets up ComfyUI, the popular open-source image engine, and a few hand-picked image models.</li>
+                                <li>Type what you want and press Go. Your history is kept, and pictures land in your Pictures library.</li>
+                                <li>For power users, the full ComfyUI interface is one click away.</li>
+                            </ul>
+                            <p class="plugin-note"><strong>Good to know:</strong> it needs an NVIDIA graphics card with about 8 GB of video memory or more (16 GB recommended), so many mini PCs, including AMD-only ones, can't run it. Setup needs the internet and tens of GB. Each image model has its own licence, and some don't allow commercial use.</p>
+                            <ul class="plugin-tags"><li>Needs an NVIDIA graphics card</li></ul>
+                            <p class="plugin-install"><i class="feather icon-feather-download" aria-hidden="true"></i> To install, open your dashboard's Plugins page and paste this address:</p>
+                            <div class="domovoi-command plugin-address">
+                                <code id="plugin-address-imagegen">https://github.com/coders-farm-official/domovoi-plugin-image-gen</code>
+                                <button type="button" class="domovoi-command-copy" data-copy-command="plugin-address-imagegen" aria-label="Copy the address of the Image Generation plugin">Copy</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <p class="plugin-empty" hidden>No plugins match that yet. <a href="#community" class="smooth-link">Ask the community</a>: someone may have made one.</p>
+            </div>
+        </section>
+        <!-- end section: catalog -->
+        <!-- start section: community -->
+        <section id="community" class="domovoi-band">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Find more from our community</h2>
+                        <p class="fs-18 mb-30px">Come find and share plugins in the Coders Farm Discord: show what you've built, swap ideas, and get help setting things up. Domovoi can install a plugin from any public git address, on GitHub, GitLab, Codeberg or your own server. Plugins from the community aren't checked by Coders Farm, so read the trust screen before you install one.</p>
+                        <a href="https://discord.gg/j3H5XamSxg" target="_blank" class="btn btn-large btn-rounded btn-domovoi fw-600 mb-30px"><i class="fa-brands fa-discord me-10px"></i>Join us on Discord</a>
+                        <p class="mb-0">Want to make your own? <a href="https://github.com/coders-farm-official/domovoi/blob/main/docs/PLUGIN_DEVELOPMENT.md" target="_blank">The plugin guide</a> shows how, and <a href="https://learn.codersfarm.org">learn.codersfarm.org</a> teaches the coding, free, from your first line.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section: community -->
+        <!-- start footer -->
+        <footer class="bg-gradient-aztec-green position-relative">
+            <div class="position-absolute left-minus-100px top-25px">
+                <img src="/images/demo-elearning-bg-05.png" alt="" class="w-80">
+            </div>
+            <div class="background-position-center-top h-100 w-100 position-absolute left-0px top-0" style="background-image: url('/images/vertical-line-bg-small.svg')"></div>
+            <div class="container footer-dark text-center text-sm-start position-relative">
+                <div class="row mb-5 sm-mb-7 xs-mb-30px">
+                    <!-- start footer column -->
+                    <div class="col-lg-3 col-md-4 col-sm-6 d-flex flex-column last-paragraph-no-margin md-mb-40px xs-mb-30px">
+                        <a href="/" class="footer-logo mb-15px d-inline-block">
+                            <img src="/images/cf-wide-logo.png" alt="Coders Farm">
+                        </a>
+                        <p class="lh-28">Growing IT professionals from hard working communities.</p>
+                        <p class="lh-28 fs-15">Coders Farm is a 501(c)(3) nonprofit in Lansing, Michigan.</p>
+                    </div>
+                    <!-- end footer column -->
+                    <!-- start footer column -->
+                    <div class="col-lg-3 col-md-4 col-sm-6 ps-4 last-paragraph-no-margin md-mb-40px xs-mb-30px">
+                        <span class="fs-17 fw-600 d-block text-white mb-10px">Explore</span>
+                        <ul>
+                            <li><a href="https://learn.codersfarm.org">Learn</a></li>
+                            <li><a href="/domovoi/">Domovoi</a></li>
+                            <li><a href="/about/">About</a></li>
+                            <li><a href="https://donate.codersfarm.org">Donate</a></li>
+                            <li><a href="/privacy/">Privacy</a></li>
+                        </ul>
+                    </div>
+                    <!-- end footer column -->
+                    <!-- start footer column -->
+                    <div class="col-lg-3 col-md-4 col-sm-6 last-paragraph-no-margin xs-mb-30px">
+                        <span class="fs-17 fw-600 d-block text-white mb-10px">Connect</span>
+                        <ul>
+                            <li><a href="https://github.com/coders-farm-official" target="_blank">GitHub</a></li>
+                            <li><a href="https://discord.gg/j3H5XamSxg" target="_blank">Discord</a></li>
+                            <li><a href="mailto:info@codersfarm.org">info@codersfarm.org</a></li>
+                        </ul>
+                    </div>
+                    <!-- end footer column -->
+                    <!-- start footer column -->
+                    <div class="col-lg-3 col-md-12 col-sm-6 text-md-center text-lg-start">
+                        <a href="https://learn.codersfarm.org" class="btn btn-extra-large btn-dark-gray btn-box-shadow btn-rounded btn-switch-text mt-30px">
+                            <span>
+                                <span class="btn-double-text" data-text="It's free!">Start learning</span>
+                                <span><i class="fa-solid fa-arrow-right"></i></span>
+                            </span>
+                        </a>
+                    </div>
+                    <!-- end footer column -->
+                </div>
+                <div class="row align-items-center footer-bottom border-top border-color-transparent-white-light pt-30px g-0">
+                    <!-- start footer menu -->
+                    <div class="col-xl-7 ps-0 text-center text-xl-start lg-mb-10px">
+                        <ul class="footer-navbar fs-16 lh-normal">
+                            <li class="nav-item">
+                                <a class="twitter" href="https://x.com/coders_farm" target="_blank" aria-label="Coders Farm on X">
+                                    <i class="fa-brands fa-x-twitter fa-2xl fa-bounce"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            </li>
+                            <li class="nav-item">
+                                <a class="linkedin" href="https://www.linkedin.com/company/7802043/" target="_blank" aria-label="Coders Farm on LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in fa-2xl fa-beat"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            </li>
+                            <li class="nav-item">
+                                <a class="facebook" href="https://www.facebook.com/codersfarm" target="_blank" aria-label="Coders Farm on Facebook">
+                                    <i class="fa-brands fa-facebook-f fa-2xl fa-shake"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- end footer menu -->
+                    <!-- start copyright -->
+                    <div class="col-xl-5 last-paragraph-no-margin text-center text-xl-end">
+                        <p class="fs-16">&copy; 2026 Coders Farm, Inc.</p>
+                    </div>
+                    <!-- start copyright -->
+                </div>
+            </div>
+        </footer>
+        <!-- end footer -->
+        <!-- start scroll progress -->
+        <div class="scroll-progress d-none d-xxl-block">
+            <a href="#" class="scroll-top" aria-label="scroll">
+                <span class="scroll-text">Back to top</span><span class="scroll-line"><span class="scroll-point"></span></span>
+            </a>
+        </div>
+        <!-- end scroll progress -->
+        <!-- javascript libraries -->
+        <script type="text/javascript" src="/js/jquery.js"></script>
+        <script type="text/javascript" src="/js/vendors.min.js"></script>
+        <script type="text/javascript" src="/js/main.js"></script>
+    </body>
+</html>

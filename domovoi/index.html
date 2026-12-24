@@ -126,9 +126,9 @@
         </header>
         <!-- end header -->
         <!-- start section: hero -->
-        <!-- Copy here and below is checked against the domovoi repo's v1.5.1 tag and main (README, docs/WINDOWS_HOST.md,
+        <!-- Copy here and below is checked against the domovoi repo's v1.6.1 tag and main (README, docs/WINDOWS_HOST.md,
              docs/LINUX_HOST.md, docs/SPARE_DEVICE_SATELLITES.md, docs/FAQ.md, docs/RELEASE_NOTES.md, docs/release/v1.3.0.md to
-             v1.5.0.md, plugins/games/HELP.md, docs/PLUGIN_DEVELOPMENT.md 4.22, android/README.md, SECURITY.md). No Domovoi versions, sizes of release files or
+             v1.6.1.md, docs/ROADMAP.md, plugins/games/HELP.md, docs/PLUGIN_DEVELOPMENT.md 4.22, android/README.md, SECURITY.md). No Domovoi versions, sizes of release files or
              checksums on purpose: every download link points at the current release. -->
         <section class="domovoi-band position-relative overflow-hidden inner-page-top">
             <div class="container">
@@ -144,6 +144,8 @@
                                 </div>
                             </div>
                         </div>
+                        <!-- 1.6.0: take this link out when the "New" labels come off the together section. -->
+                        <a href="#together" class="domovoi-hero-new smooth-link"><span class="domovoi-new">New</span> Call home, and share with friends <i class="feather icon-feather-arrow-down"></i></a>
                         <h1 class="alt-font fw-600 ls-minus-2px text-white fs-60 lh-65 sm-fs-45 sm-lh-50 mb-25px">A home assistant that lives in your house, not in the cloud.</h1>
                         <p class="fs-19 lh-32 mb-30px">A voice in every room, your music everywhere, and an app that works even offline. It runs on a computer you own, and your voice never leaves your network.</p>
                         <div>
@@ -210,28 +212,47 @@
         <!-- start section: together -->
         <!-- Friend Houses (1.4.0, for the whole household since 1.4.1), Play with a friend house (1.5.0, plugins/games/HELP.md)
              and chat from away (1.5.0, docs/FAQ.md). Tor is "the house's own private link" here; docs/SECURITY_PRIVACY.md
-             has the detail. -->
+             has the detail.
+             1.6.0 (checked against the v1.6.0 and v1.6.1 tags: docs/release/v1.6.0.md, docs/RELEASE_NOTES.md, docs/FAQ.md,
+             docs/INTERNET.md and docs/SECURITY_PRIVACY.md "Calls"): calls, photos and files with friend houses,
+             future-proof (ML-KEM) links. Keep the limits
+             line under the cards: no push servers, no phone numbers, no phone-to-phone calls. Take the "New" labels off
+             a few months after the release. -->
         <section id="together" class="domovoi-band domovoi-together">
             <div class="container">
                 <div class="row justify-content-center mb-50px sm-mb-30px">
                     <div class="col-lg-8 text-center">
-                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Your house, and your friends' houses</h2>
-                        <p class="fs-18 mb-0">Domovoi houses can make friends: messages, lists and games go straight from one house to the other, encrypted, with no Coders Farm server in between.</p>
+                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">Call home. Share with friends. Play together.</h2>
+                        <p class="fs-18 mb-0">Your house can call your family's phones and team up with friends' houses. Calls, messages, photos, files and games go straight from one end to the other, encrypted, with no Coders Farm server in between.</p>
                     </div>
                 </div>
                 <div class="row g-4 justify-content-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
                     <div class="col-lg-4 col-md-6">
                         <div class="domovoi-card">
+                            <i class="feather icon-feather-phone-call"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Call home <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Say &ldquo;Domovoi, call Mom&rdquo; and her phones ring, at home or away: whichever she answers first is connected to the room. Phones can call a room too. Calls are never recorded.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-image"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Photos and files <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Send photos, or keep an album in step with a friend's house. Each photo is rebuilt before it goes, so its location and camera details stay home. Files land in a &ldquo;From&rdquo; folder and never open by themselves.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
                             <i class="feather icon-feather-users"></i>
                             <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Friend houses</h3>
-                            <p class="mb-0">Make friends with other Domovoi houses, then send messages and share lists, by voice too: &ldquo;send the Bassetts a message&rdquo;. Off until an admin turns it on.</p>
+                            <p class="mb-0">Make friends with other Domovoi houses, then send messages and share lists, by voice too: &ldquo;send the Bassetts a message&rdquo;. A house can have up to 150 friends. Off until an admin turns it on.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="domovoi-card">
                             <i class="feather icon-feather-play-circle"></i>
                             <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Play together</h3>
-                            <p class="mb-0">Card games like Spades and Euchre on the Play page, around the house or with a friend's house. They're the first games on a new kind of online play with no cloud and no game server: each move goes straight from your house to theirs, and any plugin can build on it.</p>
+                            <p class="mb-0">Card games like Spades and Euchre on the Play page, around the house or with a friend's house. They're the first games on a new kind of online play with no cloud and no game server: each move goes straight from your house to theirs, and any plugin can build on it. <a href="#whats-next" class="smooth-link">Live play is next</a>.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
@@ -241,7 +262,15 @@
                             <p class="mb-0">Your phone chats with the house over mobile data or someone else's Wi-Fi, through the house's own private link. Set it up once at home.</p>
                         </div>
                     </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-lock"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Future-proof <span class="domovoi-new">New</span></h3>
+                            <p class="mb-0">Links between friend houses, and to your phone away from home, add post-quantum encryption on top of today's, so they stay private even against computers that don't exist yet.</p>
+                        </div>
+                    </div>
                 </div>
+                <p class="domovoi-limits">Calls ring the Domovoi app, and there are no push servers: away from home, a phone rings while the app is open, and an Android phone can choose to ring with it closed. No calls to regular phone numbers, and no phone-to-phone calls. Away calls, photos and files go over a direct, encrypted link that works best when your router allows it; when it can't connect, Domovoi says so. <a href="#no-company-server" class="smooth-link">How it works with no company server</a>.</p>
             </div>
         </section>
         <!-- end section: together -->
@@ -310,10 +339,13 @@
                             <li><i class="feather icon-feather-check-circle"></i><span>Internet radio, podcasts, audiobooks and videos.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Timers, alarms, reminders, shared lists, the news and a household calendar, by voice.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Shows your other calendars too, on the household calendar and Home's &ldquo;today and next&rdquo; card: add one by its private link, or share your phone's calendars from the app. Read-only: Domovoi never changes them.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Drop in on another room, like an intercom.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Drop in on another room like an intercom, or call someone's phone: &ldquo;call Mom&rdquo;.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Kids' rooms: chosen parents can listen in from their phone at home, like a baby monitor, and talk back. The room's light shows it, every listen is logged for the adults, and nothing is recorded.</span></li>
                             <li><i class="feather icon-feather-check-circle"></i><span>Knows who's speaking, with a new voice model that recognizes people about twice as often. Each person says &ldquo;my name is&nbsp;&hellip;&rdquo; once, and Domovoi asks only as many quick follow-ups as it needs to learn their voice.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place. Find photos and videos by what's in them, and ask what a scanned letter says. Printing and scanning too.</span></li>
-                            <li><i class="feather icon-feather-check-circle"></i><span>Plugins add more, installed from the dashboard.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Keeps your files, photos and documents in one place. Photos has a timeline, albums, favorites and &ldquo;On this day&rdquo;, and finds pictures by what's in them. Ask what a scanned letter says. Printing, scanning and zip files too.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Backs up your phone's photos to the house when you're home, and backs up the whole house, or moves it to a new computer, in one file.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Routines you set up, like &ldquo;Good morning&rdquo;, recipes read one step at a time, a printable guest Wi-Fi card, and &ldquo;Is my house OK?&rdquo; answered in one sentence.</span></li>
+                            <li><i class="feather icon-feather-check-circle"></i><span>Plugins add more, from sleep sounds to Wikipedia on your shelf, installed from the dashboard. <a href="/domovoi/plugins/" class="text-dark-gray fw-600 text-decoration-line-bottom">See the plugins</a>.</span></li>
                         </ul>
                     </div>
                     <div class="col-lg-6 doesnt">
@@ -321,6 +353,7 @@
                         <ul>
                             <li><i class="feather icon-feather-x-circle"></i><span>No cloud account, and nothing to sign up for.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>No ads, and nothing is sent to Coders Farm.</span></li>
+                            <li><i class="feather icon-feather-x-circle"></i><span>No phone company and no push servers: calls go between your house and your family's phones. It can't call regular phone numbers.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>Your voice doesn't leave your network: speech is understood on your own computer.</span></li>
                             <li><i class="feather icon-feather-x-circle"></i><span>It doesn't decide when to use the internet; your household does. At setup you choose: yes, always; sometimes; or no, keep everything in the house. You can change it later in Settings &rarr; Privacy &rarr; Internet.</span></li>
                         </ul>
@@ -335,7 +368,7 @@
                 <div class="row justify-content-center mb-50px sm-mb-30px">
                     <div class="col-lg-8 text-center">
                         <h2 class="alt-font text-dark-gray fw-600 ls-minus-2px mb-15px">The Android app</h2>
-                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone, listens along to a room's music, and chats with the house when you're away. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
+                        <p class="fs-18 mb-25px">With your Domovoi server, the app runs the whole house from your phone: it takes calls from your rooms, backs up your photos, listens along to a room's music, and chats with the house when you're away. On its own, it plays what's on your phone and runs an assistant right on the phone, even in airplane mode.</p>
                         <a href="https://play.google.com/store/apps/details?id=com.domovoi.app" target="_blank" class="btn btn-large btn-rounded btn-domovoi fw-600 mb-15px"><i class="fa-brands fa-google-play me-10px"></i>Get it on Google Play</a>
                         <p class="mb-0 fs-15">Or download the APK from <a href="https://github.com/coders-farm-official/domovoi/releases" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">the GitHub releases page</a>: the 64-bit APK fits almost every phone from about 2017 on, and the 32-bit one is for older and budget phones (everything except the on-device assistant).</p>
                     </div>
@@ -403,14 +436,14 @@
                     </div>
                     <div class="col-lg-4">
                         <h2 class="alt-font text-dark-gray fw-600 ls-minus-1px fs-30 mb-20px">Built in the open</h2>
-                        <p>MIT licensed and built in public since July 2026, with thousands of commits and automated tests. Built with AI coding agents, held to tests, a written security model and real releases.</p>
-                        <!-- Checked against SECURITY.md "Verifying a release" (repo root) at v1.3.0: SHA256SUMS, signatures
-                             (the Windows Setup with the release key, the APKs with the app's key), GitHub build provenance and
-                             CycloneDX SBOMs. -->
-                        <p>Releases are signed, and every release lists SHA-256 checksums for its files; Windows updates check the installer against the Domovoi release key before installing. Every file also has GitHub build provenance, a record of where and how it was built, and each release comes with software bills of materials (SBOMs) listing the third-party code it ships. <a href="https://github.com/coders-farm-official/domovoi/blob/main/SECURITY.md#verifying-a-release" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">How to check a release</a>.</p>
-                        <!-- Badge copied from the domovoi README. TODO(best-practices): add the OpenSSF Best Practices badge
-                             beside it, copied from the README, once the project has earned it. -->
-                        <p class="domovoi-badges"><a href="https://scorecard.dev/viewer/?uri=github.com/coders-farm-official/domovoi" target="_blank"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/coders-farm-official/domovoi?label=OpenSSF%20Scorecard&style=flat-square&labelColor=1F1A14"></a></p>
+                        <p>MIT licensed and built in public since July 2026, with thousands of commits and more than 45,000 automated tests. Built with AI coding agents, held to tests, a written security model and real releases.</p>
+                        <!-- Checked against SECURITY.md "Verifying a release" (repo root): SHA256SUMS, signatures (the Windows
+                             Setup with the release key, the APKs with the app's key), GitHub build provenance and CycloneDX
+                             SBOMs. Reproducible Android builds: android/README.md "Reproducible builds", since 1.6.1. The test
+                             count is the README's tests badge. -->
+                        <p>Releases are signed, and every release lists SHA-256 checksums for its files; Windows updates check the installer against the Domovoi release key before installing. Every file also has GitHub build provenance, a record of where and how it was built, and each release comes with software bills of materials (SBOMs) listing the third-party code it ships. The Android app's release builds are reproducible: anyone can rebuild the app from its source and check that they get the same file. <a href="https://github.com/coders-farm-official/domovoi/blob/main/SECURITY.md#verifying-a-release" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">How to check a release</a>.</p>
+                        <!-- Badges copied from the domovoi README. -->
+                        <p class="domovoi-badges"><a href="https://scorecard.dev/viewer/?uri=github.com/coders-farm-official/domovoi" target="_blank"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/coders-farm-official/domovoi?label=OpenSSF%20Scorecard&style=flat-square&labelColor=1F1A14"></a> <a href="https://www.bestpractices.dev/projects/16748" target="_blank"><img alt="OpenSSF Best Practices: passing" src="https://img.shields.io/cii/level/16748?label=OpenSSF%20Best%20Practices&style=flat-square&labelColor=1F1A14"></a></p>
                         <p>Want to build things like this? <a href="https://learn.codersfarm.org" class="text-dark-gray fw-600 text-decoration-line-bottom">Start free at learn.codersfarm.org.</a></p>
                         <a href="https://github.com/coders-farm-official/domovoi" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">See the code on GitHub</a>
                     </div>
@@ -424,6 +457,45 @@
             </div>
         </section>
         <!-- end section: privacy, open, updates -->
+        <!-- start section: what's next -->
+        <!-- The one place on the site that talks about unreleased work. It mirrors the domovoi repo's docs/ROADMAP.md
+             ("Now" and "On their own tracks"), checked 2026-12-24: plans, not promises, and never a date. When the roadmap
+             changes, change this to match; when something here ships, move it up into the page proper. -->
+        <section id="whats-next" class="domovoi-band">
+            <div class="container">
+                <div class="row justify-content-center mb-50px sm-mb-30px">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="alt-font fw-600 ls-minus-2px mb-15px">What's next</h2>
+                        <p class="fs-18 mb-0">Where Domovoi is heading. These are plans, not promises: we build in public with a small team, details may change, and we don't give dates.</p>
+                    </div>
+                </div>
+                <div class="row g-4 justify-content-center" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <div class="domovoi-card-top"><i class="feather icon-feather-zap"></i><span class="domovoi-planned">In design</span></div>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Live games with friends</h3>
+                            <p class="mb-0">Turn-based games already work between friend houses. Next is live, real-time play: one house hosts, and the friend's house connects straight to it. No matchmaking server, no relay, no account, and nothing run by us.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <div class="domovoi-card-top"><i class="feather icon-feather-user"></i><span class="domovoi-planned">In design</span></div>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">Avatars you build</h3>
+                            <p class="mb-0">Build 3D avatars from free kit parts, keep up to eight, and wear one. Your avatar can travel to friends' houses for games. Kids build freely at home; sending one to a friend's house needs an admin's OK once.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="domovoi-card">
+                            <i class="feather icon-feather-package"></i>
+                            <h3 class="alt-font fw-600 fs-24 mt-15px mb-10px">More ways to get it</h3>
+                            <p class="mb-0">The iPhone app in the App Store, the Android app on F-Droid beside Google Play, and a code-signed Windows installer.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="domovoi-limits"><a href="https://github.com/coders-farm-official/domovoi/blob/main/docs/ROADMAP.md" target="_blank">Read the full roadmap</a>, and tell us what you'd like to see on <a href="https://discord.gg/j3H5XamSxg" target="_blank">Discord</a>.</p>
+            </div>
+        </section>
+        <!-- end section: what's next -->
         <!-- start section: questions -->
         <section class="bg-very-light-gray">
             <div class="container">
@@ -494,7 +566,10 @@
                                 </div>
                                 <div id="domovoi-faq-04" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
-                                        <p>Not yet, but one is coming. <a href="https://forms.gle/wbz194RhuLmJdg3D8" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">Get an email</a> when it's out.</p>
+                                        <!-- docs/ROADMAP.md "On their own tracks" and ios/README.md "Install it on your own iPhone". When
+                                             the app is in the App Store: say yes here with the store link, add iPhone to the home page's
+                                             "On your phone" point, the about page's fact sheet and this page's JSON-LD operatingSystem. -->
+                                        <p>Not in the App Store yet, but a store build is being prepared. If you have a Mac with Xcode, you can build the app and put it on your own iPhone today: <a href="https://github.com/coders-farm-official/domovoi/blob/main/ios/README.md#install-it-on-your-own-iphone" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">the iPhone guide</a> shows how. <a href="https://forms.gle/wbz194RhuLmJdg3D8" target="_blank" class="text-dark-gray fw-600 text-decoration-line-bottom">Get an email</a> when it reaches the App Store.</p>
                                     </div>
                                 </div>
                             </div>
@@ -507,6 +582,21 @@
                                 <div id="domovoi-faq-04b" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
                                     <div class="accordion-body last-paragraph-no-margin">
                                         <p>Yes, on a Mac with Apple silicon and macOS 26 or later. <a href="https://github.com/coders-farm-official/domovoi/releases/latest/download/DomovoiSetup-mac.pkg" class="text-dark-gray fw-600 text-decoration-line-bottom">Download the Mac installer</a> and open it: the server runs in a small Linux virtual machine, with the AI models and speech recognition on the Mac's graphics chip.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 1.6.0: docs/INTERNET.md on wf/160 lists the STUN lookups and "Don't ask outside servers"; Tor is
+                                 "never a Coders Farm server" there too. -->
+                            <div id="no-company-server" class="accordion-item">
+                                <div class="accordion-header">
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#domovoi-faq-08" aria-expanded="false" data-bs-parent="#domovoi-faq">
+                                        <div class="accordion-title fs-18 position-relative pe-0 text-dark-gray fw-600 mb-0">How do calls and sharing work with no company server?</div>
+                                    </a>
+                                </div>
+                                <div id="domovoi-faq-08" class="accordion-collapse collapse" data-bs-parent="#domovoi-faq">
+                                    <div class="accordion-body last-paragraph-no-margin">
+                                        <p>Your house reaches a friend's house, and your phone when you're away, over its own private link through Tor, a network of volunteer-run relays. Big things, like photos, files and the sound of a call, go over a direct, encrypted connection between the two ends.</p>
+                                        <p>To make that direct connection, your house may ask a public lookup server what its internet address is. That server learns the address and nothing else, and you can turn these lookups off. No Coders Farm server is ever involved.</p>
                                     </div>
                                 </div>
                             </div>
